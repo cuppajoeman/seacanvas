@@ -231,26 +231,6 @@
       line-height: 1.6;
     }
 
-    .email-reveal {
-      background: #88b0c2;
-      border: none;
-      border-radius: 6px;
-      color: white;
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 16px;
-      padding: 8px 12px;
-    }
-
-    .email-reveal:hover {
-      background: #6f9aaa;
-    }
-
-    .email-link {
-      color: #004d4d;
-      font-weight: 600;
-    }
-
     .gallery {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -489,14 +469,7 @@
 
   <div id="contact" class="content" style="display: none;">
     <h2>Contact</h2>
-    <p>For more information or to ask about a custom sea canvas, send an email:</p>
-    <p>
-      <button class="email-reveal" id="email-reveal" type="button" onclick="revealEmail()">Show email address</button>
-      <span id="email-container"></span>
-    </p>
-    <noscript>
-      <p>Email: cassidyb [at] ns [dot] sympatico [dot] ca</p>
-    </noscript>
+    <p>Contact information will be available soon.</p>
     <p>Paintings are oil on canvas and depending on size, range in price from 250$ to 1250$ CAD</p>
   </div>
 
@@ -571,21 +544,6 @@
     let galleryTapTimes = [];
     let galleryMenuCloseTimer = null;
     let draggedPainting = null;
-
-    function revealEmail() {
-      const user = ['cassidy', 'b'].join('');
-      const domain = ['ns', 'sympatico', 'ca'].join('.');
-      const email = `${user}@${domain}`;
-      const button = document.getElementById('email-reveal');
-      const container = document.getElementById('email-container');
-      const link = document.createElement('a');
-
-      link.className = 'email-link';
-      link.href = `mailto:${email}`;
-      link.textContent = email;
-      container.replaceChildren(link);
-      button.style.display = 'none';
-    }
 
     function toggleMenu() {
       const navButtons = document.getElementById('nav-buttons');
